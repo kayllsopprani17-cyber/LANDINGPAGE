@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<header>
+		<div class="topbar">
+			<div class="topbar-content">
+				<div class="contact-info">
+					<a href="tel:+340000000">+34 650 000 000</a>
+					<a href="mailto:info@espai.es">info@espai.es</a>
+				</div>
+                <div class="right-section">
+                    <div class="search-bar">
+                        <form action="#" method="get">
+                            <input type="search" placeholder="Buscar..." name="search" id="search">
+                            <button type="submit">Buscar</button>
+                        </form>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Facebook</a>
+                    </div>
+                </div>
+				
+			</div>
+		</div>
+	    <!-- NAVBAR con hamburguesa -->
+	    <nav class="navbar">
+	        <div class="logo">TechSolutions</div>
+	        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+	        <label for="nav-toggle" class="hamburger">
+	            <span></span><span></span><span></span>
+	        </label>
+	        <ul class="nav-menu">
+	            <li><a href="#hero">Inicio</a></li>
+	            <li><a href="#features">Servicios</a></li>
+	            <li><a href="#contact">Contacto</a></li>
+	        </ul>
+	    </nav>
+	</header>
+
+
+    <main>
+        <!-- HERO con imagen de fondo -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>Soluciones Tecnológicas Innovadoras</h1>
+                <p>Transformamos tu negocio con tecnología de vanguardia</p>
+                <a href="#contact" class="btn-cta">Solicitar Demo</a>
+            </div>
+        </section>
+
+        <!-- FEATURES (3 columnas responsive) -->
+        <section class="features" id="features">
+            <h2>¿Por qué elegirnos?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Rápido</h3>
+                    <p>Implementación en semanas, no meses. Resultados inmediatos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Seguro</h3>
+                    <p>Máxima protección de datos con cifrado de nivel empresarial.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Escalable</h3>
+                    <p>Crece con tu negocio sin límites de capacidad.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="contact" id="contact">
+            <h2>Hablemos de tu proyecto</h2>
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="tu@email.com" required>
+                </div>
+                <input type="text" placeholder="Empresa">
+                <textarea placeholder="Cuéntanos sobre tu proyecto" rows="4" required></textarea>
+                <button type="submit">Enviar Consulta</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>TechSolutions</h4>
+                <p>Innovación que transforma</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Servicios</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p>info@techsolutions.com<br>+34 900 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 TechSolutions — Mobile-First Design</p>
+        </div>
+    </footer>
+
+</body>
+</html>
